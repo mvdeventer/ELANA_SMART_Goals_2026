@@ -57,3 +57,7 @@ Desktop.ini
 # Project-specific
 .env.local
 secrets.json
+
+
+#Ignore vscode AI rules
+.github\instructions\codacy.instructions.md
